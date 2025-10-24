@@ -7,10 +7,14 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "migrations:generate": "drizzle-kit generate",
+    "migrations:migrate": "drizzle-kit migrate"
   },
   "dependencies": {
+    "@libsql/client": "^0.15.15",
     "@nuxt/ui": "^4.0.1",
+    "drizzle-orm": "^0.44.6",
     "nuxt": "^4.1.3",
     "nuxt-auth-utils": "0.5.25",
     "vue": "^3.5.22",
@@ -18,6 +22,7 @@
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.9.0",
+    "drizzle-kit": "^0.31.5",
     "eslint": "^9.38.0",
     "typescript": "^5.9.3"
   }
